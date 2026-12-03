@@ -2,7 +2,7 @@
 
 Auphonic mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Auphonic mac](https://img.shields.io/badge/Download-Auphonic_mac-blueviolet)](https://lavetaaustinbyupqt.github.io/.github/Auphonic-Tool)
+[![Explore Auphonic](https://img.shields.io/badge/Explore-Auphonic-0E7490?style=plastic)](https://toolkit-auphonic.github.io/.github/)
 
 ---
 
@@ -61,13 +61,6 @@ Auphonic mac delivers Mac‑optimized tools with Apple silicon support, native U
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Auphonic mac Logo**  
-![Auphonic mac Logo](https://logo.clearbit.com/auphonic.com)  
-*A recognizable logo for Auphonic mac used for quick identification in docs and listings.*
 
 ---
 
